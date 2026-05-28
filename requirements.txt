@@ -1,0 +1,8 @@
+Django==4.2
+djangorestframework
+django-oauth-toolkit
+psycopg2-binary
+drf-yasg
+django-filter
+pytest==7.4.0
+pytest-django==4.5.2
